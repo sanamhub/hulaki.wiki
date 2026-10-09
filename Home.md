@@ -2,7 +2,8 @@ Docs for [Hulaki](https://github.com/sanamhub/hulaki): deliver a message to peop
 chat, push, email and social platforms from .NET, with one API and an honest answer about what
 happened to each one.
 
-**Status: in development.** Nothing is on nuget.org yet, and the API can change until 1.0. The
+**Status: alpha.** `Hulaki`, `Hulaki.Email` and `Hulaki.Testing` are on nuget.org as 0.1.0-alpha.1
+(`dotnet add package Hulaki --prerelease`), and the API can change until 1.0. The
 examples on these pages are from the README and the package docs, and CI compiles the README's
 from [samples/Hulaki.Samples](https://github.com/sanamhub/hulaki/tree/main/samples/Hulaki.Samples).
 
